@@ -1,0 +1,267 @@
+import { StyleSheet } from 'react-native';
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#F4F8FC',
+  },
+  scroll: {
+    flex: 1,
+  },
+  conteudo: {
+    paddingHorizontal: 20,
+    paddingTop: 16,
+    paddingBottom: 40,
+  },
+  topo: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    marginBottom: 22,
+  },
+  botaoVoltar: {
+    width: 40,
+    height: 40,
+    borderRadius: 12,
+    backgroundColor: '#FFFFFF',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: 12,
+    borderWidth: 1,
+    borderColor: '#E2EAF2',
+  },
+  header: {
+    flex: 1,
+    paddingTop: 2,
+  },
+  tagContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+  },
+  tag: {
+    color: '#2878C8',
+    fontSize: 11,
+    fontWeight: '700',
+    letterSpacing: 1,
+  },
+  titulo: {
+    color: '#172B4D',
+    fontSize: 25,
+    lineHeight: 31,
+    fontWeight: 'bold',
+    marginTop: 9,
+    marginBottom: 8,
+  },
+  subtitulo: {
+    color: '#64748B',
+    fontSize: 13,
+    lineHeight: 20,
+  },
+  pesquisa: {
+    gap: 11,
+    marginBottom: 22,
+  },
+  campoPesquisa: {
+    minHeight: 50,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    backgroundColor: '#FFFFFF',
+    borderWidth: 1,
+    borderColor: '#DBE3EC',
+    borderRadius: 12,
+    paddingHorizontal: 14,
+  },
+  inputPesquisa: {
+    flex: 1,
+    minHeight: 48,
+    paddingVertical: 10,
+    color: '#172B4D',
+    fontSize: 14,
+  },
+  filtroTitulo: {
+    fontSize: 15,
+    fontWeight: '700',
+    color: '#172B4D',
+    marginBottom: 11,
+  },
+  filtros: {
+    flexGrow: 0,
+    marginHorizontal: -20,
+    marginBottom: 17,
+  },
+  filtrosConteudo: {
+    paddingHorizontal: 20,
+  },
+  botaoFiltro: {
+    paddingHorizontal: 14,
+    paddingVertical: 10,
+    borderRadius: 20,
+    backgroundColor: '#FFFFFF',
+    borderWidth: 1,
+    borderColor: '#DBE3EC',
+    marginRight: 8,
+  },
+  filtroAtivo: {
+    backgroundColor: '#2878C8',
+    borderColor: '#2878C8',
+  },
+  textoFiltro: {
+    fontSize: 12,
+    color: '#64748B',
+    fontWeight: '600',
+  },
+  textoFiltroAtivo: {
+    color: '#FFFFFF',
+  },
+  aviso: {
+    backgroundColor: '#EFF6FF',
+    borderLeftWidth: 3,
+    borderLeftColor: '#2878C8',
+    borderRadius: 9,
+    padding: 12,
+    marginBottom: 19,
+  },
+  avisoTexto: {
+    fontSize: 12,
+    color: '#475569',
+    lineHeight: 18,
+  },
+  resultadosLinha: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginBottom: 13,
+  },
+  resultados: {
+    flex: 1,
+    fontSize: 13,
+    fontWeight: '700',
+    color: '#172B4D',
+  },
+  limpar: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 5,
+    padding: 5,
+  },
+  limparTexto: {
+    color: '#2878C8',
+    fontSize: 12,
+    fontWeight: '700',
+  },
+  card: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 15,
+    padding: 17,
+    marginBottom: 13,
+    borderWidth: 1,
+    borderColor: '#E2E8F0',
+    elevation: 2,
+    shadowColor: '#000000',
+    shadowOpacity: 0.045,
+    shadowRadius: 7,
+    shadowOffset: { width: 0, height: 2 },
+  },
+  cardHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 13,
+    gap: 10,
+  },
+  iconeMedicamento: {
+    width: 38,
+    height: 38,
+    borderRadius: 11,
+    backgroundColor: '#EAF3FC',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  nome: {
+    flex: 1,
+    fontSize: 16,
+    lineHeight: 21,
+    fontWeight: '700',
+    color: '#172B4D',
+  },
+  unidade: {
+    fontSize: 13,
+    color: '#64748B',
+    marginBottom: 5,
+  },
+  municipio: {
+    fontSize: 12,
+    color: '#64748B',
+    marginBottom: 13,
+  },
+  status: {
+    alignSelf: 'flex-start',
+    paddingHorizontal: 12,
+    paddingVertical: 7,
+    borderRadius: 18,
+    marginBottom: 12,
+  },
+  statusTexto: {
+    fontSize: 11,
+    fontWeight: '700',
+  },
+  disponivel: {
+    backgroundColor: '#DCFCE7',
+  },
+  textoDisponivel: {
+    color: '#166534',
+  },
+  indisponivel: {
+    backgroundColor: '#FEE2E2',
+  },
+  textoIndisponivel: {
+    color: '#991B1B',
+  },
+  consultar: {
+    backgroundColor: '#FEF3C7',
+  },
+  textoConsultar: {
+    color: '#92400E',
+  },
+  atualizacao: {
+    fontSize: 11,
+    color: '#94A3B8',
+  },
+  vazioContainer: {
+    alignItems: 'center',
+    backgroundColor: '#FFFFFF',
+    borderRadius: 15,
+    padding: 25,
+    marginTop: 8,
+    borderWidth: 1,
+    borderColor: '#E2E8F0',
+  },
+  vazio: {
+    textAlign: 'center',
+    color: '#475569',
+    fontSize: 14,
+    fontWeight: '700',
+    marginTop: 12,
+  },
+  vazioAjuda: {
+    textAlign: 'center',
+    color: '#94A3B8',
+    fontSize: 12,
+    lineHeight: 18,
+    marginTop: 6,
+  },
+  botaoLimpar: {
+    marginTop: 15,
+    backgroundColor: '#2878C8',
+    borderRadius: 9,
+    paddingHorizontal: 16,
+    paddingVertical: 10,
+  },
+  botaoLimparTexto: {
+    color: '#FFFFFF',
+    fontSize: 12,
+    fontWeight: '700',
+  },
+});
+
+export default styles;
